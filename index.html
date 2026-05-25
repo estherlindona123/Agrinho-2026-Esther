@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Agrinho 2026 — Agro Forte, Futuro Sustentável</title>
+<meta name="description" content="Projeto Agrinho 2026: o equilíbrio entre produção agrícola e preservação do meio ambiente para um futuro sustentável." />
+<link rel="stylesheet" href="style.css" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;700;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+<header class="nav">
+  <div class="container nav__inner">
+    <a href="#" class="logo">🌱 Agrinho<span>2026</span></a>
+    <nav>
+      <ul class="nav__links">
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#pilares">Pilares</a></li>
+        <li><a href="#acoes">Ações</a></li>
+        <li><a href="#quiz">Quiz</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+    <button class="menu-btn" aria-label="Abrir menu">☰</button>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero__bg"></div>
+  <div class="container hero__content">
+    <span class="badge">Concurso Agrinho 2026</span>
+    <h1>Agro forte,<br><span class="grad">futuro sustentável</span></h1>
+    <p>O equilíbrio entre quem produz o alimento e quem cuida do planeta é a semente do nosso amanhã.</p>
+    <div class="hero__cta">
+      <a href="#sobre" class="btn btn--primary">Conheça o projeto</a>
+      <a href="#quiz" class="btn btn--ghost">Faça o quiz</a>
+    </div>
+    <div class="stats">
+      <div><strong data-count="27">0</strong><span>% do PIB brasileiro vem do agro</span></div>
+      <div><strong data-count="66">0</strong><span>% do território nacional preservado</span></div>
+      <div><strong data-count="100">0</strong><span>% possível: produzir e preservar</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="sobre" class="section">
+  <div class="container grid-2">
+    <div class="reveal">
+      <span class="eyebrow">Sobre o tema</span>
+      <h2>Produzir alimento <em>e</em> proteger a vida</h2>
+      <p>O agronegócio brasileiro alimenta milhões de pessoas dentro e fora do país. Mas a verdadeira força do campo só se sustenta quando caminha junto com o respeito aos rios, às florestas e à biodiversidade.</p>
+      <p>Este projeto mostra como tecnologia, conhecimento tradicional e consciência ambiental podem transformar a forma de plantar, colher e viver no campo.</p>
+    </div>
+    <img src="assets/soil.jpg" alt="Mãos segurando terra com broto verde" class="round reveal" />
+  </div>
+</section>
+
+<section id="pilares" class="section section--alt">
+  <div class="container">
+    <div class="section__head reveal">
+      <span class="eyebrow">Pilares</span>
+      <h2>Os três caminhos do equilíbrio</h2>
+    </div>
+    <div class="cards">
+      <article class="card reveal">
+        <div class="card__icon">🌾</div>
+        <h3>Produção responsável</h3>
+        <p>Rotação de culturas, plantio direto e manejo do solo que aumentam a produtividade sem esgotar a terra.</p>
+      </article>
+      <article class="card reveal">
+        <div class="card__icon">💧</div>
+        <h3>Preservação dos recursos</h3>
+        <p>Proteção de nascentes, reflorestamento das matas ciliares e uso consciente da água em toda a propriedade.</p>
+      </article>
+      <article class="card reveal">
+        <div class="card__icon">🚜</div>
+        <h3>Tecnologia no campo</h3>
+        <p>Drones, sensores e agricultura de precisão reduzem desperdícios, agrotóxicos e impacto ambiental.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="acoes" class="section">
+  <div class="container grid-2">
+    <img src="assets/tech.jpg" alt="Trator e drone em lavoura sustentável" class="round reveal" />
+    <div class="reveal">
+      <span class="eyebrow">Ações práticas</span>
+      <h2>O que cada um pode fazer</h2>
+      <ul class="check">
+        <li>Consumir alimentos de produtores locais e sustentáveis.</li>
+        <li>Reduzir o desperdício de comida em casa e na escola.</li>
+        <li>Plantar uma árvore — começa com uma muda no quintal.</li>
+        <li>Separar o lixo e dar destino correto a embalagens.</li>
+        <li>Conhecer e valorizar o trabalho do agricultor familiar.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section section--dark">
+  <div class="container grid-2">
+    <div class="reveal">
+      <span class="eyebrow light">Meio ambiente</span>
+      <h2>Floresta em pé também é riqueza</h2>
+      <p>Cada hectare preservado é berço de água, ar puro, polinizadores e equilíbrio climático. O campo do futuro reconhece a natureza como sócia, não como obstáculo.</p>
+      <a href="#quiz" class="btn btn--primary">Teste seus conhecimentos</a>
+    </div>
+    <img src="assets/nature.jpg" alt="Floresta preservada ao lado de áreas agrícolas" class="round reveal" />
+  </div>
+</section>
+
+<section id="quiz" class="section">
+  <div class="container">
+    <div class="section__head reveal">
+      <span class="eyebrow">Quiz interativo</span>
+      <h2>Você é um agente do agro sustentável?</h2>
+    </div>
+    <div class="quiz reveal" id="quiz-box">
+      <div class="quiz__progress"><div id="bar"></div></div>
+      <h3 id="q-text">Pergunta</h3>
+      <div id="q-options" class="quiz__options"></div>
+      <p id="q-feedback" class="quiz__feedback"></p>
+      <button id="q-next" class="btn btn--primary" hidden>Próxima →</button>
+      <div id="q-result" hidden>
+        <h3>🎉 Resultado</h3>
+        <p id="score-text"></p>
+        <button class="btn btn--ghost" onclick="startQuiz()">Refazer</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contato" class="section section--alt">
+  <div class="container narrow">
+    <div class="section__head reveal">
+      <span class="eyebrow">Contato</span>
+      <h2>Deixe sua mensagem</h2>
+      <p>Compartilhe sua ideia para um campo mais forte e sustentável.</p>
+    </div>
+    <form class="form reveal" id="form">
+      <label>Nome<input type="text" required /></label>
+      <label>E-mail<input type="email" required /></label>
+      <label>Mensagem<textarea rows="4" required></textarea></label>
+      <button class="btn btn--primary" type="submit">Enviar mensagem</button>
+      <p id="form-ok" class="ok" hidden>✅ Mensagem enviada com sucesso!</p>
+    </form>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <p>🌱 <strong>Agrinho 2026</strong> — Agro Forte, Futuro Sustentável</p>
+    <p class="small">Projeto desenvolvido para o concurso Agrinho 2026.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
